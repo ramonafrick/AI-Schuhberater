@@ -1,0 +1,72 @@
+[
+  {
+    "run": "03-opt-C2-topk10",
+    "label": "Opt-C2: bge-m3, chunk=800, k=10",
+    "embedding": "bge-m3",
+    "chunk": 800,
+    "k": 10,
+    "precision": 0.7321,
+    "recall": 0.6219,
+    "ndcg": 0.8736
+  },
+  {
+    "run": "03-opt-B1-chunk400",
+    "label": "Opt-B1: bge-m3, chunk=400, k=6",
+    "embedding": "bge-m3",
+    "chunk": 400,
+    "k": 6,
+    "precision": 0.756,
+    "recall": 0.5601,
+    "ndcg": 0.8677
+  },
+  {
+    "run": "03-opt-B2-chunk1200",
+    "label": "Opt-B2: bge-m3, chunk=1200, k=6",
+    "embedding": "bge-m3",
+    "chunk": 1200,
+    "k": 6,
+    "precision": 0.7321,
+    "recall": 0.519,
+    "ndcg": 0.8633
+  },
+  {
+    "run": "02-baseline-bge-m3",
+    "label": "Baseline: bge-m3, chunk=800, k=6",
+    "embedding": "bge-m3",
+    "chunk": 800,
+    "k": 6,
+    "precision": 0.75,
+    "recall": 0.5598,
+    "ndcg": 0.8623
+  },
+  {
+    "run": "03-opt-C1-topk3",
+    "label": "Opt-C1: bge-m3, chunk=800, k=3",
+    "embedding": "bge-m3",
+    "chunk": 800,
+    "k": 3,
+    "precision": 0.7738,
+    "recall": 0.4566,
+    "ndcg": 0.8502
+  },
+  {
+    "run": "03-opt-A2-mxbai-embed-large",
+    "label": "Opt-A2: mxbai-embed-large, chunk=800, k=6",
+    "embedding": "mxbai-embed-large",
+    "chunk": 800,
+    "k": 6,
+    "precision": 0.6548,
+    "recall": 0.4279,
+    "ndcg": 0.7728
+  },
+  {
+    "run": "03-opt-A1-nomic-embed-text",
+    "label": "Opt-A1: nomic-embed-text, chunk=800, k=6",
+    "embedding": "nomic-embed-text",
+    "chunk": 800,
+    "k": 6,
+    "precision": 0.3393,
+    "recall": 0.3163,
+    "ndcg": 0.5131
+  }
+]

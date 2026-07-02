@@ -1,0 +1,40 @@
+# RunningBot — App-Abhängigkeiten (Gradio-App inkl. Shoe Brand Agent)
+# Python 3.11 · getestet unter WSL2 Ubuntu 24.04
+# Notebook-/Evaluations-Extras: siehe requirements-notebooks.txt
+
+# ── UI ────────────────────────────────────────────────────────────────────────
+gradio==6.15.2
+matplotlib==3.10.9
+
+# ── LangChain / LangGraph ─────────────────────────────────────────────────────
+langchain==1.3.2
+langchain-core==1.4.0
+langchain-community==0.4.2
+langchain-ollama==1.1.0
+langchain-qdrant==1.1.0
+langchain-text-splitters==1.1.2
+langgraph==1.2.2
+
+# ── Retrieval ─────────────────────────────────────────────────────────────────
+qdrant-client==1.18.0
+rank-bm25==0.2.2
+
+# ── Web-Suche / MCP ───────────────────────────────────────────────────────────
+tavily-python==0.7.25
+fastmcp==3.3.1
+mcp==1.27.2
+httpx==0.28.1
+requests==2.34.2
+
+# ── Vision (Shoe Brand Agent: CLIP + sqlite-vec) ──────────────────────────────
+# torch als CPU-Variante: pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch==2.12.0
+transformers==5.9.0
+sqlite-vec==0.1.9
+pillow==12.2.0
+
+# ── Basis ─────────────────────────────────────────────────────────────────────
+numpy==2.4.6
+pandas==3.0.3
+pydantic==2.13.4
+python-dotenv==1.2.2

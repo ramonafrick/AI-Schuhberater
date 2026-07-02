@@ -1,0 +1,183 @@
+{
+  "run_name": "03-opt-C1-topk3",
+  "label": "Opt-C1: bge-m3, chunk=800, k=3",
+  "embedding_model": "bge-m3",
+  "chunk_size": 800,
+  "chunk_overlap": 100,
+  "top_k": 3,
+  "n_chunks": 617,
+  "embedding_dim": 1024,
+  "avg_precision_at_3": 0.7738,
+  "avg_recall_at_3": 0.4566,
+  "avg_ndcg_at_3": 0.8502,
+  "per_query": [
+    {
+      "question": "Was ist die Sprengung (Drop) bei einem Laufschuh?",
+      "precision_at_3": 1.0,
+      "recall_at_3": 0.6667,
+      "ndcg_at_3": 1.0
+    },
+    {
+      "question": "Was bedeutet Pronation beim Laufen?",
+      "precision_at_3": 0.6667,
+      "recall_at_3": 0.5,
+      "ndcg_at_3": 1.0
+    },
+    {
+      "question": "Wie viel Platz sollte ein Laufschuh an der Zehenspitze haben?",
+      "precision_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "ndcg_at_3": 1.0
+    },
+    {
+      "question": "Was ist der Unterschied zwischen Fersenläufer, Mittelfussläufer und Vorderfussläufer?",
+      "precision_at_3": 0.6667,
+      "recall_at_3": 0.25,
+      "ndcg_at_3": 1.0
+    },
+    {
+      "question": "Was ist ein Hallux valgus und wie beeinflusst er die Schuhwahl?",
+      "precision_at_3": 1.0,
+      "recall_at_3": 0.2,
+      "ndcg_at_3": 1.0
+    },
+    {
+      "question": "Ich bin Einsteiger und laufe einmal pro Woche ca. 5 km. Welchen Laufschuh empfehle ich mir?",
+      "precision_at_3": 1.0,
+      "recall_at_3": 0.8,
+      "ndcg_at_3": 1.0
+    },
+    {
+      "question": "Was ist der Unterschied zwischen Plattfuss, Senkfuss und Hohlfuss und welche Schuhe sind jeweils geeignet?",
+      "precision_at_3": 0.0,
+      "recall_at_3": 0.0,
+      "ndcg_at_3": 0.0
+    },
+    {
+      "question": "Wann brauche ich Einlegesohlen für meine Laufschuhe und was bewirken sie?",
+      "precision_at_3": 1.0,
+      "recall_at_3": 0.2,
+      "ndcg_at_3": 1.0
+    },
+    {
+      "question": "Ich laufe 3–4 mal pro Woche und absolviere ca. 40 km wöchentlich. Welche Anforderungen stellt das an meine Laufschuhe?",
+      "precision_at_3": 1.0,
+      "recall_at_3": 0.4,
+      "ndcg_at_3": 1.0
+    },
+    {
+      "question": "Was sind Traillaufschuhe und wann brauche ich sie?",
+      "precision_at_3": 1.0,
+      "recall_at_3": 0.5,
+      "ndcg_at_3": 1.0
+    },
+    {
+      "question": "Ich habe einen Spreizfuss mit beginnendem Hallux valgus und laufe 2–3 mal pro Woche auf Asphalt. Welcher Laufschuh und welche Einlagen sind für mich geeignet?",
+      "precision_at_3": 0.0,
+      "recall_at_3": 0.0,
+      "ndcg_at_3": 0.0
+    },
+    {
+      "question": "Ich bin erfahrener Läufer mit Mittelfussaufsatz und laufe 60 km pro Woche. Ich habe Beschwerden an der Achillessehne. Kann mein Schuh dafür mitverantwortlich sein?",
+      "precision_at_3": 1.0,
+      "recall_at_3": 0.4,
+      "ndcg_at_3": 1.0
+    },
+    {
+      "question": "Ich trainiere als Semi-Profi 5 mal pro Woche (ca. 80 km), laufe auf dem Vorderfuss und möchte meinen Schuhrotationsplan optimieren. Was empfiehlst du?",
+      "precision_at_3": 0.3333,
+      "recall_at_3": 0.1667,
+      "ndcg_at_3": 1.0
+    },
+    {
+      "question": "Ich bin 45 Jahre alt, habe leichte Kniebeschwerden, bin Fersenläufer mit Überpronation und laufe 25 km pro Woche auf Asphalt. Welcher Schuhtyp passt zu mir und was sollte ich sonst beachten?",
+      "precision_at_3": 0.3333,
+      "recall_at_3": 0.1429,
+      "ndcg_at_3": 0.5
+    },
+    {
+      "question": "Ich möchte von Fersenläufer auf Mittelfussaufsatz umstellen. Wie gehe ich das an und welchen Schuh brauche ich dafür?",
+      "precision_at_3": 0.6667,
+      "recall_at_3": 0.1429,
+      "ndcg_at_3": 1.0
+    },
+    {
+      "question": "Gibt es Unterschiede zwischen Damen- und Herrenlaufschuhen?",
+      "precision_at_3": 1.0,
+      "recall_at_3": 0.6667,
+      "ndcg_at_3": 1.0
+    },
+    {
+      "question": "Ich bin Frau, 28 Jahre alt, Laufeinsteigerin, kenne meinen Fusstyp nicht, Budget CHF 150. Was empfiehlst du mir?",
+      "precision_at_3": 1.0,
+      "recall_at_3": 0.3333,
+      "ndcg_at_3": 1.0
+    },
+    {
+      "question": "Ich möchte meinen ersten 10-km-Lauf auf der Strasse absolvieren. Ich trainiere aber auch gelegentlich im Wald und auf Kieswegen. Brauche ich einen Trail-Schuh?",
+      "precision_at_3": 1.0,
+      "recall_at_3": 0.6667,
+      "ndcg_at_3": 1.0
+    },
+    {
+      "question": "Wann brauche ich wirklich einen Trail-Schuh und wann reicht ein normaler Strassenlaufschuh?",
+      "precision_at_3": 1.0,
+      "recall_at_3": 0.5,
+      "ndcg_at_3": 1.0
+    },
+    {
+      "question": "Ich bin 15 Jahre alt, trainiere regelmässig als Mehrkämpfer und möchte für die Schule einen 10-km-Lauf auf der Strasse absolvieren. Welchen Schuh empfiehlst du mir?",
+      "precision_at_3": 1.0,
+      "recall_at_3": 0.6667,
+      "ndcg_at_3": 1.0
+    },
+    {
+      "question": "Ich habe vor 4 Jahren einen ASICS DS Trainer gekauft. Gibt es diesen Schuh noch für meinen Wettkampf? Ich bin Mittelfussläuferin mit leichter Überpronation und suche zusätzlich einen Trainingsschuh für den Dauerlauf. Budget unbeschränkt.",
+      "precision_at_3": 1.0,
+      "recall_at_3": 0.5,
+      "ndcg_at_3": 1.0
+    },
+    {
+      "question": "Wie wähle ich die richtige Schuhgrösse beim Laufschuh?",
+      "precision_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "ndcg_at_3": 1.0
+    },
+    {
+      "question": "Ich laufe hauptsächlich auf der Strasse – worauf muss ich bei der Sohle achten?",
+      "precision_at_3": 1.0,
+      "recall_at_3": 0.6667,
+      "ndcg_at_3": 1.0
+    },
+    {
+      "question": "Ich bin Mittel-Langstreckenläuferin mit leichter Überpronation und bevorzuge ASICS. Ich suche einen leichten Wettkampfschuh und einen Trainingsschuh.",
+      "precision_at_3": 0.6667,
+      "recall_at_3": 0.5,
+      "ndcg_at_3": 0.9197
+    },
+    {
+      "question": "Ich habe einen 6 Jahre alten Adidas-Laufschuh mit dem ich nicht zufrieden war. Ich möchte wieder regelmässig 2 mal pro Woche ca. 6 km laufen. Welchen Schuh empfiehlst du mir?",
+      "precision_at_3": 1.0,
+      "recall_at_3": 0.75,
+      "ndcg_at_3": 1.0
+    },
+    {
+      "question": "Welche Eigenschaften sollte ein Laufschuh für das Training auf der Laufbahn haben?",
+      "precision_at_3": 0.0,
+      "recall_at_3": 0.0,
+      "ndcg_at_3": 0.0
+    },
+    {
+      "question": "Ich trainiere regelmässig auf der Laufbahn und suche einen leichten Trainingsschuh mit direktem Bodengefühl und sehr dünner Sohle. Was empfiehlst du mir?",
+      "precision_at_3": 0.6667,
+      "recall_at_3": 0.5,
+      "ndcg_at_3": 0.6934
+    },
+    {
+      "question": "Was ist der Unterschied zwischen einem Laufbahnschuh und einem normalen Strassentrainingsschuh?",
+      "precision_at_3": 0.6667,
+      "recall_at_3": 0.6667,
+      "ndcg_at_3": 0.6934
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+# RunningBot — Zusatz-Abhängigkeiten für Notebooks & Evaluation
+# Erst requirements.txt installieren, dann: pip install -r requirements-notebooks.txt
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+ipykernel==7.2.0
+nest-asyncio
+
+# ── Datenbeschaffung (Notebook 01) ────────────────────────────────────────────
+wikipedia==1.4.0
+beautifulsoup4==4.14.3
+
+# ── Evaluation (Notebooks 02–04, 06, 08, 10, 11b, 15) ────────────────────────
+wandb==0.25.1
+ragas==0.2.6
+openai==2.29.0
+langchain-openai==1.2.1
+langchain-classic==1.0.3
+
+# ── Agent-Notebooks (09–12) ───────────────────────────────────────────────────
+langchain-tavily==0.2.18
+
+# ── Tracing (optional) ────────────────────────────────────────────────────────
+arize-phoenix==14.14.0
+openinference-instrumentation-langchain==0.1.63

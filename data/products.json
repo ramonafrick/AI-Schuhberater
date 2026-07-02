@@ -1,0 +1,1750 @@
+[
+  {
+    "name": "ASICS Metaspeed Sky Tokyo",
+    "kategorie": "Wettkampf",
+    "daempfung": "mittel",
+    "stabilitaet": "neutral",
+    "sprengung_mm": 5,
+    "pronation": "Neutral",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "leichte Supination"
+    ],
+    "untergrund": [
+      "Strasse",
+      "Bahn"
+    ],
+    "hallux_valgus_geeignet": false,
+    "schuhweite": "schmal",
+    "gewicht_g": 171,
+    "einlegesohlen_geeignet": false,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 80
+    },
+    "koerpergewicht_hinweis": "Nur für leichte bis mittelschwere Läufer bis ca. 80 kg – minimale Dämpfung und Carbon-Platte setzen gute Lauftechnik voraus.",
+    "disziplin": [
+      "Wettkampf",
+      "Marathon",
+      "Halbmarathon"
+    ],
+    "preis_chf": 325,
+    "beschreibung": "Carbon-Rennschuh für Streckenlauf (stride). Nidax-Schaum, 5mm Sprengung, sehr leicht (Herren ca. 195g). Für neutrale Läufer bis ca. 80kg. Enger Schnitt – nicht bei Hallux valgus oder breitem Vorfuss. Unisex-Modell.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage asics.com/ch (Juni 2026)",
+    "neutralschuh": true
+  },
+  {
+    "name": "ASICS Metaspeed Edge Tokyo",
+    "kategorie": "Wettkampf",
+    "daempfung": "mittel",
+    "stabilitaet": "neutral",
+    "sprengung_mm": 5,
+    "pronation": "Neutral",
+    "fusstyp_empfehlung": [
+      "Normalfuss"
+    ],
+    "untergrund": [
+      "Strasse",
+      "Bahn"
+    ],
+    "hallux_valgus_geeignet": false,
+    "schuhweite": "schmal",
+    "gewicht_g": 168,
+    "einlegesohlen_geeignet": false,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 80
+    },
+    "koerpergewicht_hinweis": "Nur für leichte bis mittelschwere Läufer bis ca. 80 kg – für cadence-Läufer mit guter Technik.",
+    "disziplin": [
+      "Wettkampf",
+      "10km",
+      "Halbmarathon"
+    ],
+    "preis_chf": 325,
+    "beschreibung": "Carbon-Rennschuh für Frequenzläufer (cadence). Höhere Sprengung als Sky, mehr Vorfussflexion. Für neutrale Läufer. Enger Schnitt, nicht für breiten Vorfuss. Unisex-Modell.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage asics.com/ch (Juni 2026)",
+    "neutralschuh": true
+  },
+  {
+    "name": "ASICS Magic Speed 5",
+    "kategorie": "Wettkampf",
+    "daempfung": "mittel",
+    "stabilitaet": "neutral",
+    "sprengung_mm": 6,
+    "pronation": "Neutral",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "schmaler Fuss"
+    ],
+    "untergrund": [
+      "Strasse",
+      "Bahn"
+    ],
+    "hallux_valgus_geeignet": false,
+    "schuhweite": "schmal-mittel",
+    "gewicht_g": 195,
+    "einlegesohlen_geeignet": false,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 85
+    },
+    "koerpergewicht_hinweis": "Geeignet bis ca. 85 kg. Bei höherem Gewicht fehlt die nötige Dämpfung für längere Belastungen.",
+    "disziplin": [
+      "Wettkampf",
+      "Bahntraining",
+      "Tempotraining",
+      "5km",
+      "10km"
+    ],
+    "preis_chf": 230,
+    "beschreibung": "Leichter Wettkampf- und Temposchuh mit Carbonfaserplatte. Für 5km bis Halbmarathon geeignet, auch Bahntraining. Neutralschuh ohne Pronationsstütze. Schlanker ASICS-Schnitt. Ab 15 Jahren. Unisex-Modell.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage asics.com/ch (Juni 2026)",
+    "neutralschuh": true
+  },
+  {
+    "name": "ASICS GT-1000 14",
+    "kategorie": "Stabilität",
+    "daempfung": "mittel",
+    "stabilitaet": "mittel",
+    "sprengung_mm": 10,
+    "pronation": "Überpronation",
+    "fusstyp_empfehlung": [
+      "Überpronation",
+      "Senkfuss",
+      "schmaler Fuss"
+    ],
+    "untergrund": [
+      "Strasse",
+      "Laufbahn"
+    ],
+    "hallux_valgus_geeignet": true,
+    "schuhweite": "schmal-mittel",
+    "gewicht_g": 268,
+    "einlegesohlen_geeignet": true,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 85
+    },
+    "koerpergewicht_hinweis": "Geeignet bis ca. 85 kg. Bei höherem Gewicht GT-2000 oder Gel-Kayano bevorzugen – mehr Dämpfung und Stabilität.",
+    "disziplin": [
+      "Training",
+      "Dauerlauf",
+      "Langstrecke"
+    ],
+    "preis_chf": 160,
+    "beschreibung": "Einstiegs-Stabilitätsschuh mit medialer Post (Pronationsstütze). Leichter, schlanker Stabilitätsschuh für tägliches Training. Geeignet für Läufer mit Überpronation. Sprengung 10mm. Erhältlich für Männer und Frauen.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage asics.com/ch (Juni 2026)",
+    "neutralschuh": false
+  },
+  {
+    "name": "ASICS GT-2000 14",
+    "kategorie": "Stabilität",
+    "daempfung": "mittel-hoch",
+    "stabilitaet": "mittel",
+    "sprengung_mm": 10,
+    "pronation": "Überpronation",
+    "fusstyp_empfehlung": [
+      "Überpronation",
+      "Senkfuss",
+      "schmaler bis mittlerer Fuss"
+    ],
+    "untergrund": [
+      "Strasse",
+      "Laufbahn"
+    ],
+    "hallux_valgus_geeignet": true,
+    "schuhweite": "schmal-mittel",
+    "gewicht_g": 272,
+    "einlegesohlen_geeignet": true,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 95
+    },
+    "koerpergewicht_hinweis": "Geeignet bis ca. 95 kg. Gute Wahl für mittelschwere Läufer mit Überpronation. Bei über 95 kg Gel-Kayano bevorzugen.",
+    "disziplin": [
+      "Training",
+      "Dauerlauf",
+      "Langstrecke",
+      "Halbmarathon"
+    ],
+    "preis_chf": 200,
+    "beschreibung": "Stabilitätsschuh mit mehr Dämpfung als GT-1000. 3D Space Construction Technologie für natürliche Bewegung bei gleichzeitiger Pronationskontrolle. Ideal für längere Distanzen mit Überpronation. Sprengung 10mm. Erhältlich für Männer und Frauen.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage asics.com/ch (Juni 2026)",
+    "neutralschuh": false
+  },
+  {
+    "name": "ASICS Gel-Kayano 32",
+    "kategorie": "Stabilität",
+    "daempfung": "hoch",
+    "stabilitaet": "hoch",
+    "sprengung_mm": 10,
+    "pronation": "Starke Überpronation",
+    "fusstyp_empfehlung": [
+      "starke Überpronation",
+      "Knickfuss",
+      "Plattfuss"
+    ],
+    "untergrund": [
+      "Strasse"
+    ],
+    "hallux_valgus_geeignet": true,
+    "schuhweite": "mittel",
+    "gewicht_g": 310,
+    "einlegesohlen_geeignet": true,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 130
+    },
+    "koerpergewicht_hinweis": "Geeignet für alle Gewichtsklassen. Maximale Dämpfung und Stützfunktion – ideal auch für schwere Läufer mit Pronationsproblemen.",
+    "disziplin": [
+      "Training",
+      "Langstrecke",
+      "Marathon"
+    ],
+    "preis_chf": 240,
+    "beschreibung": "Premium-Stabilitätsschuh für starke Überpronation. LightStrike Pro Schaum, höchste Dämpfung im ASICS-Sortiment. 4D Guidance System für maximale Laufstabilität. Sprengung 10mm. Erhältlich für Männer und Frauen.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage asics.com/ch (Juni 2026)",
+    "neutralschuh": false
+  },
+  {
+    "name": "ASICS Gel-Nimbus 28",
+    "kategorie": "Neutral",
+    "daempfung": "sehr hoch",
+    "stabilitaet": "neutral",
+    "sprengung_mm": 10,
+    "pronation": "Neutral",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "leichte Supination"
+    ],
+    "untergrund": [
+      "Strasse"
+    ],
+    "hallux_valgus_geeignet": true,
+    "schuhweite": "mittel-breit",
+    "gewicht_g": 298,
+    "einlegesohlen_geeignet": true,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 130
+    },
+    "koerpergewicht_hinweis": "Geeignet für alle Gewichtsklassen. Maximaldämpfung – ideal auch für schwere Läufer ohne Pronationsproblem.",
+    "disziplin": [
+      "Training",
+      "Langstrecke",
+      "Marathon",
+      "Regeneration"
+    ],
+    "preis_chf": 240,
+    "beschreibung": "Premium-Neutralschuh mit maximaler Dämpfung. PureGEL-Technologie für sanftes Auftreten. Keine Pronationsstütze – nur für neutrale Läufer oder Supinierer. Breite Modellvariante verfügbar. Sprengung 10mm. Erhältlich für Männer und Frauen.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage asics.com/ch (Juni 2026)",
+    "neutralschuh": true
+  },
+  {
+    "name": "ASICS Gel-Cumulus 28",
+    "kategorie": "Neutral",
+    "daempfung": "hoch",
+    "stabilitaet": "neutral",
+    "sprengung_mm": 10,
+    "pronation": "Neutral",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "schmaler bis mittlerer Fuss"
+    ],
+    "untergrund": [
+      "Strasse"
+    ],
+    "hallux_valgus_geeignet": false,
+    "schuhweite": "schmal-mittel",
+    "gewicht_g": 275,
+    "einlegesohlen_geeignet": true,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 100
+    },
+    "koerpergewicht_hinweis": "Geeignet bis ca. 100 kg. Für schwerere Läufer Gel-Nimbus bevorzugen.",
+    "disziplin": [
+      "Training",
+      "Dauerlauf",
+      "Langstrecke"
+    ],
+    "preis_chf": 180,
+    "beschreibung": "Allround-Neutralschuh für tägliches Training. Gute Dämpfung, vielseitig einsetzbar. Keine Pronationsstütze – für neutrale Läufer. Erhältlich auch in Schmal- und Breitvariante. Sprengung 10mm. Erhältlich für Männer und Frauen.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage asics.com/ch (Juni 2026)",
+    "neutralschuh": true
+  },
+  {
+    "name": "ASICS Gel-Pulse 17",
+    "kategorie": "Neutral",
+    "daempfung": "mittel",
+    "stabilitaet": "neutral",
+    "sprengung_mm": 10,
+    "pronation": "Neutral",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "Einsteiger"
+    ],
+    "untergrund": [
+      "Strasse"
+    ],
+    "hallux_valgus_geeignet": false,
+    "schuhweite": "schmal-mittel",
+    "gewicht_g": 252,
+    "einlegesohlen_geeignet": true,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 80
+    },
+    "koerpergewicht_hinweis": "Geeignet bis ca. 80 kg. Für schwerere Einsteiger GT-1000 oder Gel-Cumulus wählen – mehr Dämpfung und Halt.",
+    "disziplin": [
+      "Training",
+      "Einsteiger"
+    ],
+    "preis_chf": 135,
+    "beschreibung": "Einstiegs-Neutralschuh für kurze bis mittlere Distanzen. Gute Dämpfung zum günstigen Preis. Keine Pronationsstütze. Ideal für Einsteiger mit neutralem Laufstil. Sprengung 10mm. Erhältlich für Männer und Frauen.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage asics.com/ch (Juni 2026)",
+    "neutralschuh": true
+  },
+  {
+    "name": "ASICS Trabuco 14",
+    "kategorie": "Trail",
+    "daempfung": "mittel-hoch",
+    "stabilitaet": "mittel",
+    "sprengung_mm": 8,
+    "pronation": "Neutral bis leichte Überpronation",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "schmaler Fuss"
+    ],
+    "untergrund": [
+      "Trail",
+      "Bergwege",
+      "Schotter"
+    ],
+    "hallux_valgus_geeignet": false,
+    "schuhweite": "schmal",
+    "gewicht_g": 298,
+    "einlegesohlen_geeignet": false,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 95
+    },
+    "koerpergewicht_hinweis": "Geeignet bis ca. 95 kg. Für schwerere Trailläufer Hoka Speedgoat bevorzugen.",
+    "disziplin": [
+      "Trail",
+      "Berglauf",
+      "Gelände"
+    ],
+    "preis_chf": 200,
+    "beschreibung": "Trail-Laufschuh für Bergwege, Schotter und gemischtes Gelände. Profilierte Aussensohle für Grip. Leichte mediale Führung. Wasserfeste Variante (GTX) erhältlich. Erhältlich für Männer und Frauen.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage asics.com/ch (Juni 2026)",
+    "neutralschuh": false
+  },
+  {
+    "name": "Mizuno Wave Rider 29",
+    "kategorie": "Neutral",
+    "daempfung": "mittel-hoch",
+    "stabilitaet": "neutral",
+    "sprengung_mm": 12,
+    "pronation": "Neutral",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "schmaler bis mittlerer Fuss"
+    ],
+    "untergrund": [
+      "Strasse"
+    ],
+    "hallux_valgus_geeignet": false,
+    "schuhweite": "schmal-mittel",
+    "gewicht_g": 262,
+    "einlegesohlen_geeignet": true,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 95
+    },
+    "koerpergewicht_hinweis": "Geeignet bis ca. 95 kg. Für schwerere Läufer Wave Sky oder Wave Inspire empfohlen.",
+    "disziplin": [
+      "Training",
+      "Halbmarathon",
+      "Dauerlauf"
+    ],
+    "preis_chf": 200,
+    "beschreibung": "Klassischer Neutralschuh mit Mizuno Wave-Technologie für natürliche Dämpfung. Kein Stützelement – für neutrale Läufer. Leichtes, atmungsaktives Obermaterial. Sprengung 12mm. Erhältlich für Männer und Frauen.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage mizunoshop.ch (Juni 2026)",
+    "neutralschuh": true
+  },
+  {
+    "name": "Mizuno Wave Inspire 22",
+    "kategorie": "Stabilität",
+    "daempfung": "hoch",
+    "stabilitaet": "mittel-hoch",
+    "sprengung_mm": 12,
+    "pronation": "Überpronation",
+    "fusstyp_empfehlung": [
+      "Überpronation",
+      "Senkfuss",
+      "mittlerer Fuss"
+    ],
+    "untergrund": [
+      "Strasse"
+    ],
+    "hallux_valgus_geeignet": true,
+    "schuhweite": "mittel",
+    "gewicht_g": 298,
+    "einlegesohlen_geeignet": true,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 110
+    },
+    "koerpergewicht_hinweis": "Geeignet bis ca. 110 kg. Gute Wahl für schwere Läufer mit Überpronation dank hoher Dämpfung und Stabilität.",
+    "disziplin": [
+      "Training",
+      "Langstrecke",
+      "Marathon"
+    ],
+    "preis_chf": 200,
+    "beschreibung": "Stabilitätsschuh mit Wave-Technologie und medialer Stütze für Überpronation. Kombination aus Dämpfung und Pronationskontrolle für längere Distanzen. Sprengung 12mm. Erhältlich für Männer und Frauen.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage mizunoshop.ch (Juni 2026)",
+    "neutralschuh": false
+  },
+  {
+    "name": "Mizuno Wave Sky 9",
+    "kategorie": "Neutral",
+    "daempfung": "sehr hoch",
+    "stabilitaet": "neutral",
+    "sprengung_mm": 10,
+    "pronation": "Neutral",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "mittlerer Fuss"
+    ],
+    "untergrund": [
+      "Strasse"
+    ],
+    "hallux_valgus_geeignet": true,
+    "schuhweite": "mittel",
+    "gewicht_g": 285,
+    "einlegesohlen_geeignet": true,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 120
+    },
+    "koerpergewicht_hinweis": "Geeignet bis ca. 120 kg. Maximale Dämpfung macht ihn auch für schwere Läufer ohne Pronationsproblem geeignet.",
+    "disziplin": [
+      "Training",
+      "Langstrecke",
+      "Regeneration"
+    ],
+    "preis_chf": 220,
+    "beschreibung": "Premium-Neutralschuh mit maximaler Dämpfung durch Enerzy-Core-Schaum. Keine Pronationsstütze – nur für neutrale Läufer. Ideal für Langläufe und Regeneration. Sprengung 10mm. Erhältlich für Männer und Frauen.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage mizunoshop.ch (Juni 2026)",
+    "neutralschuh": true
+  },
+  {
+    "name": "Mizuno Wave Rebellion Pro 3",
+    "kategorie": "Wettkampf",
+    "daempfung": "mittel",
+    "stabilitaet": "neutral",
+    "sprengung_mm": 6,
+    "pronation": "Neutral",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "schmaler Fuss"
+    ],
+    "untergrund": [
+      "Strasse",
+      "Bahn"
+    ],
+    "hallux_valgus_geeignet": false,
+    "schuhweite": "schmal-mittel",
+    "gewicht_g": 196,
+    "einlegesohlen_geeignet": false,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 82
+    },
+    "koerpergewicht_hinweis": "Geeignet bis ca. 82 kg. Carbon-Rennschuh für trainierte, leichte Läufer.",
+    "disziplin": [
+      "Wettkampf",
+      "Marathon",
+      "Tempotraining"
+    ],
+    "preis_chf": 260,
+    "beschreibung": "Carbon-Wettkampfschuh mit Carbonplatte und Enerzy-Schaum. Für Wettkämpfe und Tempoläufe. Neutralschuh ohne Stütze. Leicht und reaktiv. Sprengung 6mm. Erhältlich für Männer und Frauen.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage mizunoshop.ch (Juni 2026)",
+    "neutralschuh": true
+  },
+  {
+    "name": "Adidas Supernova Rise 2",
+    "kategorie": "Neutral",
+    "daempfung": "hoch",
+    "stabilitaet": "neutral",
+    "sprengung_mm": 10,
+    "pronation": "Neutral",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "Einsteiger"
+    ],
+    "untergrund": [
+      "Strasse"
+    ],
+    "hallux_valgus_geeignet": true,
+    "schuhweite": "mittel-breit",
+    "gewicht_g": 285,
+    "einlegesohlen_geeignet": true,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 100
+    },
+    "koerpergewicht_hinweis": "Geeignet bis ca. 100 kg. Guter Einstiegsschuh auch für schwerere Anfänger dank breitem Schuhbett und guter Dämpfung.",
+    "disziplin": [
+      "Training",
+      "Langstrecke",
+      "Einsteiger"
+    ],
+    "preis_chf": 139,
+    "beschreibung": "Allround-Neutralschuh für tägliches Training. Weiche Lightstrike Pro Dämpfung. Kein Stützelement. Vielseitig und komfortabel. Erhältlich für Männer und Frauen.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage adidas.ch (Juni 2026)",
+    "neutralschuh": true
+  },
+  {
+    "name": "Adidas Ultraboost 5",
+    "kategorie": "Neutral",
+    "daempfung": "sehr hoch",
+    "stabilitaet": "neutral",
+    "sprengung_mm": 10,
+    "pronation": "Neutral",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "mittlerer bis breiter Fuss"
+    ],
+    "untergrund": [
+      "Strasse"
+    ],
+    "hallux_valgus_geeignet": true,
+    "schuhweite": "mittel-breit",
+    "gewicht_g": 310,
+    "einlegesohlen_geeignet": true,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 120
+    },
+    "koerpergewicht_hinweis": "Geeignet bis ca. 120 kg. BOOST-Dämpfung trägt auch schwere Läufer gut ab. Primeknit-Oberschuh gibt bei Hallux valgus nach.",
+    "disziplin": [
+      "Training",
+      "Langstrecke",
+      "Alltag"
+    ],
+    "preis_chf": 210,
+    "beschreibung": "Komfort-Laufschuh mit Boost-Dämpfung und Primeknit-Obermaterial. Neutralschuh, kein Stützelement. Sehr gute Energierückgabe. Auch für Alltag geeignet. Erhältlich für Männer und Frauen.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage adidas.ch (Juni 2026)",
+    "neutralschuh": true
+  },
+  {
+    "name": "Adidas Adizero Boston 13",
+    "kategorie": "Wettkampf",
+    "daempfung": "mittel",
+    "stabilitaet": "neutral",
+    "sprengung_mm": 8,
+    "pronation": "Neutral",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "mittlerer Fuss"
+    ],
+    "untergrund": [
+      "Strasse"
+    ],
+    "hallux_valgus_geeignet": false,
+    "schuhweite": "schmal-mittel",
+    "gewicht_g": 226,
+    "einlegesohlen_geeignet": false,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 88
+    },
+    "koerpergewicht_hinweis": "Geeignet bis ca. 88 kg. Vielseitiger Wettkampfschuh für trainierte Läufer.",
+    "disziplin": [
+      "Wettkampf",
+      "Tempotraining",
+      "Halbmarathon",
+      "Marathon"
+    ],
+    "preis_chf": 180,
+    "beschreibung": "Temposchuh zwischen Trainings- und Wettkampfschuh. Leichter Neutralschuh mit Lightstrike Pro Schaum. Für Tempoläufe, Halbmarathon und Marathon. Kein Stützelement. Erhältlich für Männer und Frauen.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage adidas.ch (Juni 2026)",
+    "neutralschuh": true
+  },
+  {
+    "name": "Adidas Adizero Adios Pro 4",
+    "kategorie": "Wettkampf",
+    "daempfung": "mittel",
+    "stabilitaet": "neutral",
+    "sprengung_mm": 6,
+    "pronation": "Neutral",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "schmaler Fuss"
+    ],
+    "untergrund": [
+      "Strasse"
+    ],
+    "hallux_valgus_geeignet": false,
+    "schuhweite": "schmal",
+    "gewicht_g": 190,
+    "einlegesohlen_geeignet": false,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 80
+    },
+    "koerpergewicht_hinweis": "Nur für leichte Läufer bis ca. 80 kg. Top-Rennschuh setzt gute Technik und niedrigeres Körpergewicht voraus.",
+    "disziplin": [
+      "Wettkampf",
+      "Marathon"
+    ],
+    "preis_chf": 259,
+    "beschreibung": "Carbon-Wettkampfschuh für Marathon und Halbmarathon. Energierods-Carbonplatte, Lightstrike Pro Schaum. Neutralschuh, sehr leicht. Sprengung 8.5mm. Erhältlich für Männer und Frauen.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage adidas.ch (Juni 2026)",
+    "neutralschuh": true
+  },
+  {
+    "name": "Adidas Response Super",
+    "kategorie": "Stabilität",
+    "daempfung": "mittel",
+    "stabilitaet": "mittel",
+    "sprengung_mm": 10,
+    "pronation": "Überpronation",
+    "fusstyp_empfehlung": [
+      "Überpronation",
+      "Senkfuss",
+      "mittlerer Fuss"
+    ],
+    "untergrund": [
+      "Strasse"
+    ],
+    "hallux_valgus_geeignet": true,
+    "schuhweite": "mittel",
+    "gewicht_g": 270,
+    "einlegesohlen_geeignet": true,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 95
+    },
+    "koerpergewicht_hinweis": "Geeignet bis ca. 95 kg. Günstiger Einstieg in Stabilitätsschuhe auch für schwerere Anfänger.",
+    "disziplin": [
+      "Training",
+      "Einsteiger",
+      "Dauerlauf"
+    ],
+    "preis_chf": 99,
+    "beschreibung": "Stabilitätsschuh für Einsteiger und gelegentliche Läufer. Mediale Stütze für Überpronation. Robuste Konstruktion, gute Dämpfung. Günstigster Stabilitätsschuh im Sortiment. Erhältlich für Männer und Frauen.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage adidas.ch (Juni 2026)",
+    "neutralschuh": false
+  },
+  {
+    "name": "New Balance Fresh Foam X 1080v14",
+    "kategorie": "Neutral",
+    "daempfung": "sehr hoch",
+    "stabilitaet": "neutral",
+    "sprengung_mm": 6,
+    "pronation": "Neutral",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "mittlerer Fuss"
+    ],
+    "untergrund": [
+      "Strasse"
+    ],
+    "hallux_valgus_geeignet": true,
+    "schuhweite": "mittel (auch in breit erhältlich)",
+    "gewicht_g": 270,
+    "einlegesohlen_geeignet": true,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 120
+    },
+    "koerpergewicht_hinweis": "Geeignet bis ca. 120 kg. Auch in Breitweite (2E) erhältlich – ideal für schwere Läufer mit Hallux valgus.",
+    "disziplin": [
+      "Training",
+      "Langstrecke",
+      "Regeneration"
+    ],
+    "preis_chf": 200,
+    "beschreibung": "Premium-Neutralschuh mit maximaler Fresh Foam X Dämpfung. Kein Stützelement – für neutrale Läufer. Ideal für lange Läufe und Regeneration. Breite Modellvariante verfügbar. Sprengung 6mm. Erhältlich für Männer und Frauen.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage newbalance.ch (Juni 2026)",
+    "neutralschuh": true
+  },
+  {
+    "name": "New Balance 860v15",
+    "kategorie": "Stabilität",
+    "daempfung": "hoch",
+    "stabilitaet": "mittel",
+    "sprengung_mm": 10,
+    "pronation": "Überpronation",
+    "fusstyp_empfehlung": [
+      "Überpronation",
+      "Senkfuss"
+    ],
+    "untergrund": [
+      "Strasse"
+    ],
+    "hallux_valgus_geeignet": true,
+    "schuhweite": "mittel (auch in breit erhältlich)",
+    "gewicht_g": 298,
+    "einlegesohlen_geeignet": true,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 115
+    },
+    "koerpergewicht_hinweis": "Geeignet bis ca. 115 kg. New Balance bietet Breitweite an – gut für schwere Läufer mit Überpronation und Hallux valgus.",
+    "disziplin": [
+      "Training",
+      "Langstrecke"
+    ],
+    "preis_chf": 190,
+    "beschreibung": "Stabilitätsschuh mit Fresh Foam X Dämpfung und medialer Post. Für Läufer mit Überpronation. Gute Balance zwischen Dämpfung und Stabilität. Sprengung 10mm. Erhältlich für Männer und Frauen.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage newbalance.ch (Juni 2026)",
+    "neutralschuh": false
+  },
+  {
+    "name": "New Balance FuelCell SuperComp Elite v5",
+    "kategorie": "Wettkampf",
+    "daempfung": "mittel",
+    "stabilitaet": "neutral",
+    "sprengung_mm": 4,
+    "pronation": "Neutral",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "schmaler Fuss"
+    ],
+    "untergrund": [
+      "Strasse"
+    ],
+    "hallux_valgus_geeignet": false,
+    "schuhweite": "schmal",
+    "gewicht_g": 195,
+    "einlegesohlen_geeignet": false,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 80
+    },
+    "koerpergewicht_hinweis": "Nur für leichte Läufer bis ca. 80 kg. Carbon-Rennschuh für trainierte schnelle Läufer.",
+    "disziplin": [
+      "Wettkampf",
+      "Marathon"
+    ],
+    "preis_chf": 290,
+    "beschreibung": "Carbon-Wettkampfschuh für Marathon und Halbmarathon. FuelCell-Schaum mit Carbonplatte. Neutralschuh, sehr leicht und reaktiv. Sprengung 4mm. Erhältlich für Männer und Frauen.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage newbalance.ch (Juni 2026)",
+    "neutralschuh": true
+  },
+  {
+    "name": "Brooks Ghost 17",
+    "kategorie": "Neutral",
+    "daempfung": "hoch",
+    "stabilitaet": "neutral",
+    "sprengung_mm": 12,
+    "pronation": "Neutral",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "mittlerer bis breiter Fuss"
+    ],
+    "untergrund": [
+      "Strasse"
+    ],
+    "hallux_valgus_geeignet": true,
+    "schuhweite": "mittel-breit",
+    "gewicht_g": 283,
+    "einlegesohlen_geeignet": true,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 110
+    },
+    "koerpergewicht_hinweis": "Geeignet bis ca. 110 kg. Breites Schuhbett und gute Dämpfung – gut auch für schwerere Läufer ohne Pronationsprobleme.",
+    "disziplin": [
+      "Training",
+      "Langstrecke"
+    ],
+    "preis_chf": 200,
+    "beschreibung": "Meistverkaufter Neutralschuh von Brooks. DNA LOFT v3 Schaum, weiches Laufgefühl. KEIN Stützelement – ausschliesslich für neutrale Läufer geeignet. Bei Überpronation stattdessen Adrenaline GTS wählen. Sprengung 10mm. Erhältlich für Männer und Frauen.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage brooksrunning.com/de_ch (Juni 2026)",
+    "neutralschuh": true
+  },
+  {
+    "name": "Brooks Adrenaline GTS 25",
+    "kategorie": "Stabilität",
+    "daempfung": "mittel-hoch",
+    "stabilitaet": "mittel",
+    "sprengung_mm": 12,
+    "pronation": "Überpronation",
+    "fusstyp_empfehlung": [
+      "Überpronation",
+      "mittlerer bis breiter Fuss"
+    ],
+    "untergrund": [
+      "Strasse"
+    ],
+    "hallux_valgus_geeignet": true,
+    "schuhweite": "mittel-breit",
+    "gewicht_g": 295,
+    "einlegesohlen_geeignet": true,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 115
+    },
+    "koerpergewicht_hinweis": "Geeignet bis ca. 115 kg. GuideRails und gute Dämpfung – einer der besten Stabilitätsschuhe auch für schwerere Läufer.",
+    "disziplin": [
+      "Training",
+      "Langstrecke"
+    ],
+    "preis_chf": 200,
+    "beschreibung": "Stabilitätsschuh mit GuideRails-Technologie für sanfte Pronationskontrolle. Ideal für Läufer mit leichter bis mittlerer Überpronation. DNA LOFT v3 Dämpfung. GuideRails stützen nur wenn nötig – natürliche Bewegung bleibt erhalten. Sprengung 10mm. Erhältlich für Männer und Frauen.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage brooksrunning.com/de_ch (Juni 2026)",
+    "neutralschuh": false
+  },
+  {
+    "name": "Brooks Hyperion 3",
+    "kategorie": "Wettkampf",
+    "daempfung": "gering-mittel",
+    "stabilitaet": "neutral",
+    "sprengung_mm": 6,
+    "pronation": "Neutral",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "schmaler bis mittlerer Fuss"
+    ],
+    "untergrund": [
+      "Strasse",
+      "Bahn"
+    ],
+    "hallux_valgus_geeignet": false,
+    "schuhweite": "schmal-mittel",
+    "gewicht_g": 196,
+    "einlegesohlen_geeignet": false,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 82
+    },
+    "koerpergewicht_hinweis": "Geeignet bis ca. 82 kg. Leichter Rennschuh für trainierte Läufer.",
+    "disziplin": [
+      "Wettkampf",
+      "Tempotraining",
+      "Bahntraining",
+      "5km",
+      "10km"
+    ],
+    "preis_chf": 200,
+    "beschreibung": "Leichter Temposchuh für Wettkämpfe und schnelle Trainingseinheiten. Neutralschuh ohne Stützelement. DNA Flash Schaum für Energierückgabe. Für 5km bis Halbmarathon. Sprengung 8mm. Erhältlich für Männer und Frauen.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage brooksrunning.com/de_ch (Juni 2026)",
+    "neutralschuh": true
+  },
+  {
+    "name": "ON Cloudmonster 3",
+    "kategorie": "Neutral",
+    "daempfung": "sehr hoch",
+    "stabilitaet": "neutral",
+    "sprengung_mm": 6,
+    "pronation": "Neutral",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "mittlerer Fuss"
+    ],
+    "untergrund": [
+      "Strasse"
+    ],
+    "hallux_valgus_geeignet": true,
+    "schuhweite": "mittel",
+    "gewicht_g": 290,
+    "einlegesohlen_geeignet": true,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 110
+    },
+    "koerpergewicht_hinweis": "Geeignet bis ca. 110 kg. CloudTec-Sohle bietet auch für schwerere Läufer gute Dämpfung.",
+    "disziplin": [
+      "Training",
+      "Langstrecke"
+    ],
+    "preis_chf": 250,
+    "beschreibung": "Maximaldämpfungs-Neutralschuh mit ON CloudTec-Technologie. Sehr weich, keine Pronationsstütze. Für tägliches Training und lange Läufe. Hohes Gewicht für ON-Verhältnisse. Erhältlich für Männer und Frauen.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage on.com/de-ch (Juni 2026)",
+    "neutralschuh": true
+  },
+  {
+    "name": "ON Cloudultra 3",
+    "kategorie": "Trail",
+    "daempfung": "mittel-hoch",
+    "stabilitaet": "mittel",
+    "sprengung_mm": 6,
+    "pronation": "Neutral bis leichte Überpronation",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "mittlerer Fuss"
+    ],
+    "untergrund": [
+      "Trail",
+      "Berglauf",
+      "Alpenpässe"
+    ],
+    "hallux_valgus_geeignet": false,
+    "schuhweite": "mittel",
+    "gewicht_g": 270,
+    "einlegesohlen_geeignet": false,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 100
+    },
+    "koerpergewicht_hinweis": "Geeignet bis ca. 100 kg. Für schwerere Trailläufer Hoka Speedgoat bevorzugen.",
+    "disziplin": [
+      "Trail",
+      "Ultratrail",
+      "Berglauf"
+    ],
+    "preis_chf": 250,
+    "beschreibung": "Trail-Laufschuh mit leichter medialer Führung. Für Berglauf und technisches Gelände. Missionsion Trail bis Ultratrail. Dual-density CloudTec für Grip und Dämpfung. Erhältlich für Männer und Frauen.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage on.com/de-ch (Juni 2026)",
+    "neutralschuh": false
+  },
+  {
+    "name": "Hoka Clifton 10",
+    "kategorie": "Neutral",
+    "daempfung": "sehr hoch",
+    "stabilitaet": "neutral",
+    "sprengung_mm": 5,
+    "pronation": "Neutral",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "mittlerer bis breiter Fuss"
+    ],
+    "untergrund": [
+      "Strasse"
+    ],
+    "hallux_valgus_geeignet": true,
+    "schuhweite": "mittel-breit",
+    "gewicht_g": 252,
+    "einlegesohlen_geeignet": true,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 120
+    },
+    "koerpergewicht_hinweis": "Geeignet bis ca. 120 kg. Maximaldämpfung und breite Sohle – ideal auch für schwere Läufer mit Hallux valgus.",
+    "disziplin": [
+      "Training",
+      "Langstrecke",
+      "Regeneration"
+    ],
+    "preis_chf": 180,
+    "beschreibung": "Meistverkaufter Neutralschuh von Hoka. Maximale Dämpfung, sehr leichtes Gewicht. Kein Stützelement – nur für neutrale Läufer. Wide-Variante verfügbar. Meta-Rocker für effizienten Abrollbewegung. Sprengung 5mm. Erhältlich für Männer und Frauen.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage hoka.com/en/ch (Juni 2026)",
+    "neutralschuh": true
+  },
+  {
+    "name": "Hoka Speedgoat 6",
+    "kategorie": "Trail",
+    "daempfung": "hoch",
+    "stabilitaet": "mittel",
+    "sprengung_mm": 4,
+    "pronation": "Neutral",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "mittlerer Fuss"
+    ],
+    "untergrund": [
+      "Trail",
+      "Berglauf",
+      "Fels",
+      "Geröll"
+    ],
+    "hallux_valgus_geeignet": false,
+    "schuhweite": "mittel",
+    "gewicht_g": 290,
+    "einlegesohlen_geeignet": false,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 115
+    },
+    "koerpergewicht_hinweis": "Geeignet bis ca. 115 kg. Hohe Dämpfung macht ihn auch für schwere Trailläufer geeignet.",
+    "disziplin": [
+      "Trail",
+      "Ultratrail",
+      "Berglauf"
+    ],
+    "preis_chf": 180,
+    "beschreibung": "Premium-Trailschuh für technisches Gelände und Berglauf. Maximaldämpfung auf dem Trail. Vibram Megagrip-Aussensohle. Leichte mediale Führung durch Geometrie. Kein explizites Stützelement. Erhältlich für Männer und Frauen.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage hoka.com/en/ch (Juni 2026)",
+    "neutralschuh": false
+  },
+  {
+    "name": "Salomon Speedcross 6",
+    "kategorie": "Trail",
+    "daempfung": "mittel",
+    "stabilitaet": "hoch",
+    "sprengung_mm": 10,
+    "pronation": "Neutral bis leichte Überpronation",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "schmaler Fuss"
+    ],
+    "untergrund": [
+      "Trail",
+      "Schlamm",
+      "technisches Gelände"
+    ],
+    "hallux_valgus_geeignet": false,
+    "schuhweite": "schmal",
+    "gewicht_g": 310,
+    "einlegesohlen_geeignet": false,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 95
+    },
+    "koerpergewicht_hinweis": "Geeignet bis ca. 95 kg. Für schwerere Trailläufer Hoka Speedgoat oder Salomon S/Lab Ultra bevorzugen.",
+    "disziplin": [
+      "Trail",
+      "Berglauf",
+      "Schlamm"
+    ],
+    "preis_chf": 180,
+    "beschreibung": "Trailschuh für weichen, rutschigen Untergrund und Schlamm. Aggressives Chevron-Profil. Leichte mediale Führung durch Schuhgeometrie. Für technisches Gelände und kurze bis mittlere Distanzen. Erhältlich für Männer und Frauen.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage salomon.com/de-ch (Juni 2026)",
+    "neutralschuh": false
+  },
+  {
+    "name": "Salomon S/Lab Ultra V2",
+    "kategorie": "Trail",
+    "daempfung": "mittel-hoch",
+    "stabilitaet": "mittel",
+    "sprengung_mm": 8,
+    "pronation": "Neutral",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "schmaler bis mittlerer Fuss"
+    ],
+    "untergrund": [
+      "Trail",
+      "Ultratrail",
+      "Berglauf"
+    ],
+    "hallux_valgus_geeignet": false,
+    "schuhweite": "schmal-mittel",
+    "gewicht_g": 255,
+    "einlegesohlen_geeignet": false,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 90
+    },
+    "koerpergewicht_hinweis": "Geeignet bis ca. 90 kg. Leichter Ultratrailschuh – für schwerere Läufer Hoka Speedgoat empfohlen.",
+    "disziplin": [
+      "Trail",
+      "Ultratrail",
+      "lange Distanzen"
+    ],
+    "preis_chf": 280,
+    "beschreibung": "Ultratrail-Wettkampfschuh für lange Distanzen. Energy Surge Schaum, EnergyCell für Dämpfung. Neutralschuh ohne explizite Stütze. Für erfahrene Trailläufer. Erhältlich für Männer und Frauen.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage salomon.com/de-ch / berg-freunde.ch (Juni 2026)",
+    "neutralschuh": false
+  },
+  {
+    "name": "Nike Vaporfly 4",
+    "kategorie": "Wettkampf",
+    "daempfung": "mittel",
+    "stabilitaet": "neutral",
+    "sprengung_mm": 8,
+    "pronation": "Neutral",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "schmaler Fuss"
+    ],
+    "untergrund": [
+      "Strasse"
+    ],
+    "hallux_valgus_geeignet": false,
+    "schuhweite": "schmal",
+    "gewicht_g": 187,
+    "einlegesohlen_geeignet": false,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 82
+    },
+    "koerpergewicht_hinweis": "Nur für leichte Läufer bis ca. 82 kg. Referenz-Rennschuh für trainierte Wettkampfläufer.",
+    "disziplin": [
+      "Wettkampf",
+      "Marathon"
+    ],
+    "preis_chf": 300,
+    "beschreibung": "Carbon-Wettkampfschuh für Marathon und Halbmarathon. ZoomX Schaum mit Carbonplatte. Neutralschuh, sehr leicht. Marktführer im Wettkampfsegment. Sprengung 8mm. Erhältlich für Männer und Frauen.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage nike.com/ch (Juni 2026)",
+    "neutralschuh": true
+  },
+  {
+    "name": "Saucony Ride 19",
+    "kategorie": "Neutral",
+    "daempfung": "mittel-hoch",
+    "stabilitaet": "neutral",
+    "sprengung_mm": 8,
+    "pronation": "Neutral",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "mittlerer Fuss"
+    ],
+    "untergrund": [
+      "Strasse"
+    ],
+    "hallux_valgus_geeignet": false,
+    "schuhweite": "schmal-mittel",
+    "gewicht_g": 262,
+    "einlegesohlen_geeignet": true,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 95
+    },
+    "koerpergewicht_hinweis": "Geeignet bis ca. 95 kg. Für schwerere Läufer Saucony Triumph oder vergleichbaren Maxdämpfungsschuh bevorzugen.",
+    "disziplin": [
+      "Training",
+      "Halbmarathon"
+    ],
+    "preis_chf": 180,
+    "beschreibung": "Allround-Neutralschuh für tägliches Training. PWRRUN Dämpfung, guter Komfort. Kein Stützelement – für neutrale Läufer. Vielseitig für verschiedene Distanzen. Erhältlich für Männer und Frauen.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage saucony.ch (Juni 2026)",
+    "neutralschuh": true
+  },
+  {
+    "name": "Brooks Cascadia 19",
+    "kategorie": "Trail",
+    "daempfung": "mittel-hoch",
+    "stabilitaet": "mittel",
+    "sprengung_mm": 8,
+    "pronation": "Neutral bis leichte Überpronation",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "mittlerer Fuss"
+    ],
+    "untergrund": [
+      "Trail",
+      "Bergwege",
+      "gemischtes Gelände"
+    ],
+    "hallux_valgus_geeignet": false,
+    "schuhweite": "mittel",
+    "gewicht_g": 298,
+    "einlegesohlen_geeignet": false,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 105
+    },
+    "koerpergewicht_hinweis": "Geeignet bis ca. 105 kg. Vielseitiger Trailschuh auch für schwerere Läufer auf gemischtem Gelände.",
+    "disziplin": [
+      "Trail",
+      "Berglauf",
+      "gemischtes Gelände"
+    ],
+    "preis_chf": 210,
+    "beschreibung": "Trailschuh für gemischtes und technisches Gelände. TrailTack Gummisohle für Grip. Leichte mediale Führung. Für Bergwege und Waldpfade. Erhältlich für Männer und Frauen.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage brooksrunning.com/de_ch (Juni 2026)",
+    "neutralschuh": false
+  },
+  {
+    "name": "Puma Deviate NITRO Elite 4",
+    "kategorie": "Wettkampf",
+    "daempfung": "mittel-hoch",
+    "stabilitaet": "neutral",
+    "sprengung_mm": 8,
+    "pronation": "Neutral",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "leichte Supination"
+    ],
+    "untergrund": [
+      "Strasse"
+    ],
+    "hallux_valgus_geeignet": false,
+    "schuhweite": "mittel",
+    "gewicht_g": 170,
+    "einlegesohlen_geeignet": false,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 85
+    },
+    "koerpergewicht_hinweis": "Bis ca. 85 kg. Carbon-Platte und sportliche Geometrie erfordern gute Lauftechnik.",
+    "disziplin": [
+      "Wettkampf",
+      "10km",
+      "Halbmarathon",
+      "Marathon"
+    ],
+    "preis_chf": 300,
+    "beschreibung": "Premium-Carbon-Rennschuh mit NITROFOAM ELITE und PWRPLATE Carbon-Platte. 170g, Stack 38/30mm, 8mm Sprengung. Zugänglicherer Fit als Vorgänger. Für neutrale Läufer bis ca. 85kg auf der Strasse.",
+    "geschlecht": [
+      "Männer"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage puma.com / RunRepeat / Believe in the Run (Juni 2026)",
+    "neutralschuh": true
+  },
+  {
+    "name": "Puma Deviate NITRO Elite 4 Damen",
+    "kategorie": "Wettkampf",
+    "daempfung": "mittel-hoch",
+    "stabilitaet": "neutral",
+    "sprengung_mm": 8,
+    "pronation": "Neutral",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "leichte Supination"
+    ],
+    "untergrund": [
+      "Strasse"
+    ],
+    "hallux_valgus_geeignet": false,
+    "schuhweite": "mittel",
+    "gewicht_g": 142,
+    "einlegesohlen_geeignet": false,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 80
+    },
+    "koerpergewicht_hinweis": "Bis ca. 80 kg. Carbon-Platte erfordert gute Lauftechnik und Kraftniveau.",
+    "disziplin": [
+      "Wettkampf",
+      "10km",
+      "Halbmarathon",
+      "Marathon"
+    ],
+    "preis_chf": 300,
+    "beschreibung": "Damen-Carbon-Rennschuh mit NITROFOAM ELITE und PWRPLATE. 142g, Stack 38/30mm, 8mm Sprengung. Leichter Wettkampfschuh für neutrale Läuferinnen bis ca. 80kg.",
+    "geschlecht": [
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage puma.com / RunRepeat / Believe in the Run (Juni 2026)",
+    "neutralschuh": true
+  },
+  {
+    "name": "Puma FAST-R NITRO Elite 3",
+    "kategorie": "Wettkampf",
+    "daempfung": "mittel",
+    "stabilitaet": "neutral",
+    "sprengung_mm": 8,
+    "pronation": "Neutral",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "Vorfussläufer",
+      "schmaler Fuss"
+    ],
+    "untergrund": [
+      "Strasse"
+    ],
+    "hallux_valgus_geeignet": false,
+    "schuhweite": "schmal",
+    "gewicht_g": 170,
+    "einlegesohlen_geeignet": false,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 80
+    },
+    "koerpergewicht_hinweis": "Bis ca. 80 kg. Aggressivster Puma-Rennschuh – nur für erfahrene Wettkampfläufer mit guter Technik.",
+    "disziplin": [
+      "Wettkampf",
+      "5km",
+      "10km",
+      "Halbmarathon",
+      "Marathon"
+    ],
+    "preis_chf": 360,
+    "beschreibung": "Aggressivster Puma-Rennschuh mit erweiterter PWRPLATE Carbon-Platte und NITROFOAM ELITE. Stack 40/32mm, 8mm Sprengung, 170g. Einer der schnellsten Rennschuhe weltweit. Enger Schnitt für Vorfussläufer.",
+    "geschlecht": [
+      "Männer"
+    ],
+    "alter_min_jahre": 16,
+    "preis_quelle": "Hersteller-Homepage puma.com / Doctors of Running / Believe in the Run (Juni 2026)",
+    "neutralschuh": true
+  },
+  {
+    "name": "Puma FAST-R NITRO Elite 3 Damen",
+    "kategorie": "Wettkampf",
+    "daempfung": "mittel",
+    "stabilitaet": "neutral",
+    "sprengung_mm": 8,
+    "pronation": "Neutral",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "Vorfussläufer",
+      "schmaler Fuss"
+    ],
+    "untergrund": [
+      "Strasse"
+    ],
+    "hallux_valgus_geeignet": false,
+    "schuhweite": "schmal",
+    "gewicht_g": 145,
+    "einlegesohlen_geeignet": false,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 75
+    },
+    "koerpergewicht_hinweis": "Bis ca. 75 kg. Sehr aggressiver Wettkampfschuh – nur für trainierte Läuferinnen mit guter Lauftechnik.",
+    "disziplin": [
+      "Wettkampf",
+      "5km",
+      "10km",
+      "Halbmarathon",
+      "Marathon"
+    ],
+    "preis_chf": 360,
+    "beschreibung": "Damen-Rennschuh mit erweiterter PWRPLATE Carbon-Platte und NITROFOAM ELITE. ca. 145g, Stack 40/32mm, 8mm Sprengung. Sehr enger Schnitt, nur für erfahrene Wettkampfläuferinnen.",
+    "geschlecht": [
+      "Frauen"
+    ],
+    "alter_min_jahre": 16,
+    "preis_quelle": "Hersteller-Homepage puma.com / Doctors of Running / Believe in the Run (Juni 2026)",
+    "neutralschuh": true
+  },
+  {
+    "name": "Puma Velocity NITRO 4 Damen",
+    "kategorie": "Training",
+    "daempfung": "hoch",
+    "stabilitaet": "neutral",
+    "sprengung_mm": 10,
+    "pronation": "Neutral",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "schmaler Fuss"
+    ],
+    "untergrund": [
+      "Strasse"
+    ],
+    "hallux_valgus_geeignet": false,
+    "schuhweite": "schmal",
+    "gewicht_g": 193,
+    "einlegesohlen_geeignet": true,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 100
+    },
+    "koerpergewicht_hinweis": "Geeignet bis ca. 100 kg. Gute Alltagsdämpfung durch vollständige NITROFOAM-Mittelsohle.",
+    "disziplin": [
+      "Training",
+      "Dauerlauf",
+      "Halbmarathon",
+      "Marathon"
+    ],
+    "preis_chf": 160,
+    "beschreibung": "Vielseitiger Damen-Trainingsschuh mit vollständiger NITROFOAM-Mittelsohle, Stack 34/24mm, 10mm Sprengung, 193g. Tendiert zu schmalem Schnitt. Guter Alltagstrainer für neutrale Läuferinnen.",
+    "geschlecht": [
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage puma.com / Doctors of Running (Juni 2026)",
+    "neutralschuh": true
+  },
+  {
+    "name": "Puma Electrify NITRO 4 Damen",
+    "kategorie": "Training",
+    "daempfung": "mittel",
+    "stabilitaet": "neutral",
+    "sprengung_mm": 10,
+    "pronation": "Neutral",
+    "fusstyp_empfehlung": [
+      "Normalfuss"
+    ],
+    "untergrund": [
+      "Strasse"
+    ],
+    "hallux_valgus_geeignet": false,
+    "schuhweite": "mittel",
+    "gewicht_g": 225,
+    "einlegesohlen_geeignet": true,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 95
+    },
+    "koerpergewicht_hinweis": "Geeignet bis ca. 95 kg. NITROFOAM + PROFOAMLITE-Kombination für reaktionsfreudigen Alltags- und Tempolauf.",
+    "disziplin": [
+      "Training",
+      "Tempotraining",
+      "5km",
+      "10km"
+    ],
+    "preis_chf": 120,
+    "beschreibung": "Günstiger Einstieg in die Puma NITRO-Linie. NITROFOAM + PROFOAMLITE-Mischung, 10mm Sprengung. Vielseitiger Alltags- und Tempotrainer für neutrale Läuferinnen. Gutes Preis-Leistungs-Verhältnis.",
+    "geschlecht": [
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage puma.com / RunRepeat (Juni 2026)",
+    "neutralschuh": true
+  },
+  {
+    "name": "Puma Propio NITRO",
+    "kategorie": "Training",
+    "daempfung": "minimal",
+    "stabilitaet": "neutral",
+    "sprengung_mm": 4,
+    "pronation": "Neutral",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "Vorfussläufer",
+      "schmaler Fuss"
+    ],
+    "untergrund": [
+      "Bahn",
+      "Laufbahn"
+    ],
+    "hallux_valgus_geeignet": false,
+    "schuhweite": "schmal-mittel",
+    "gewicht_g": 142,
+    "einlegesohlen_geeignet": false,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 80
+    },
+    "koerpergewicht_hinweis": "Bis ca. 80 kg. Sehr dünne Sohle (20mm Stapelhöhe) mit fast keiner Dämpfung – nur für erfahrene Läufer mit guter Lauftechnik.",
+    "disziplin": [
+      "Bahntraining",
+      "Tempotraining",
+      "5km",
+      "10km"
+    ],
+    "preis_chf": 145,
+    "beschreibung": "Puma Laufbahn-Trainingsschuh mit NITROFOAM, 20mm Stapelhöhe, 4mm Sprengung, 142g. Sehr dünne Sohle mit fast keiner Dämpfung – direktes, bodennahes Laufgefühl für optimale Kraftübertragung und Stabilität in der Kurve. Nur für Bahn – nicht für Strasse oder Dauerlauf geeignet.",
+    "geschlecht": [
+      "Männer"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage puma.com / Runnea (Juni 2026)",
+    "neutralschuh": true
+  },
+  {
+    "name": "Puma Propio NITRO Damen",
+    "kategorie": "Training",
+    "daempfung": "minimal",
+    "stabilitaet": "neutral",
+    "sprengung_mm": 4,
+    "pronation": "Neutral",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "Vorfussläufer",
+      "schmaler Fuss"
+    ],
+    "untergrund": [
+      "Bahn",
+      "Laufbahn"
+    ],
+    "hallux_valgus_geeignet": false,
+    "schuhweite": "schmal-mittel",
+    "gewicht_g": 120,
+    "einlegesohlen_geeignet": false,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 75
+    },
+    "koerpergewicht_hinweis": "Bis ca. 75 kg. Sehr dünne Sohle mit fast keiner Dämpfung – nur für Läuferinnen mit Bahnerfahrung und guter Technik.",
+    "disziplin": [
+      "Bahntraining",
+      "Tempotraining",
+      "5km",
+      "10km"
+    ],
+    "preis_chf": 145,
+    "beschreibung": "Puma Damen-Laufbahn-Trainingsschuh mit NITROFOAM, 20mm Stapelhöhe, 4mm Sprengung, ca. 120g. Sehr dünne Sohle mit fast keiner Dämpfung – direktes Bodengefühl für schnelle Bahneinheiten. Nicht für Strasse oder Dauerlauf.",
+    "geschlecht": [
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage puma.com / Runnea (Juni 2026)",
+    "neutralschuh": true
+  },
+  {
+    "name": "Puma ForeverRun NITRO 2",
+    "kategorie": "Stabilität",
+    "daempfung": "hoch",
+    "stabilitaet": "mittel",
+    "sprengung_mm": 8,
+    "pronation": "Überpronation",
+    "fusstyp_empfehlung": [
+      "Überpronation",
+      "Senkfuss",
+      "breiter Fuss"
+    ],
+    "untergrund": [
+      "Strasse"
+    ],
+    "hallux_valgus_geeignet": true,
+    "schuhweite": "breit",
+    "gewicht_g": 283,
+    "einlegesohlen_geeignet": true,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 110
+    },
+    "koerpergewicht_hinweis": "Geeignet bis ca. 110 kg. Breite Passform und dual-density NITROFOAM ideal für schwerere Läufer mit Überpronation.",
+    "disziplin": [
+      "Training",
+      "Dauerlauf",
+      "Langstrecke",
+      "Halbmarathon",
+      "Marathon"
+    ],
+    "preis_chf": 180,
+    "beschreibung": "Puma Stabilitätsschuh mit RunGuide-Technologie: weicherer NITROFOAM-Kern umgeben von härterer Randzone für Pronationskontrolle. Dual-density Mittelsohle, breite Passform (121mm Vorfuss), Stack 35/27mm, 8mm Sprengung, 283g. Für leichte bis mittlere Überpronation.",
+    "geschlecht": [
+      "Männer"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage puma.com / RunRepeat / Believe in the Run (Juni 2026)",
+    "neutralschuh": false
+  },
+  {
+    "name": "Puma ForeverRun NITRO 2 Damen",
+    "kategorie": "Stabilität",
+    "daempfung": "hoch",
+    "stabilitaet": "mittel",
+    "sprengung_mm": 8,
+    "pronation": "Überpronation",
+    "fusstyp_empfehlung": [
+      "Überpronation",
+      "Senkfuss",
+      "breiter Fuss"
+    ],
+    "untergrund": [
+      "Strasse"
+    ],
+    "hallux_valgus_geeignet": true,
+    "schuhweite": "breit",
+    "gewicht_g": 255,
+    "einlegesohlen_geeignet": true,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 100
+    },
+    "koerpergewicht_hinweis": "Geeignet bis ca. 100 kg. Breite Passform und RunGuide-Stabilisierung für Läuferinnen mit Überpronation.",
+    "disziplin": [
+      "Training",
+      "Dauerlauf",
+      "Langstrecke",
+      "Halbmarathon",
+      "Marathon"
+    ],
+    "preis_chf": 180,
+    "beschreibung": "Puma Damen-Stabilitätsschuh mit RunGuide-Technologie: dual-density NITROFOAM für Pronationskontrolle. Breite Passform, Stack 35/27mm, 8mm Sprengung, 255g. Für Läuferinnen mit leichter bis mittlerer Überpronation. Auch bei Hallux valgus geeignet.",
+    "geschlecht": [
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage puma.com / RunRepeat / Believe in the Run (Juni 2026)",
+    "neutralschuh": false
+  },
+  {
+    "name": "Nike Zoom Rival Waffle 6",
+    "kategorie": "Training",
+    "daempfung": "minimal",
+    "stabilitaet": "neutral",
+    "sprengung_mm": 3,
+    "pronation": "Neutral",
+    "fusstyp_empfehlung": [
+      "Normalfuss",
+      "Vorfussläufer",
+      "schmaler Fuss"
+    ],
+    "untergrund": [
+      "Bahn",
+      "Laufbahn",
+      "Strasse"
+    ],
+    "hallux_valgus_geeignet": false,
+    "schuhweite": "schmal",
+    "gewicht_g": 170,
+    "einlegesohlen_geeignet": false,
+    "koerpergewicht_empfehlung_kg": {
+      "min": 0,
+      "max": 80
+    },
+    "koerpergewicht_hinweis": "Bis ca. 80 kg. Minimale Dämpfung (ZoomX) und sehr niedrige Sprengung (3mm) – direktes Bodengefühl, nur für erfahrene Läufer mit guter Technik.",
+    "disziplin": [
+      "Bahntraining",
+      "Tempotraining",
+      "Cross Country",
+      "5km",
+      "10km"
+    ],
+    "preis_chf": 99.95,
+    "beschreibung": "Nike Bahn- und Cross-Country-Trainingsschuh mit ZoomX-Schaum, Waffle-Gummisohle für Grip auf Bahn und Gelände, 3mm Sprengung, 170g. Sehr dünne Sohle – direktes, bodennahes Laufgefühl für optimale Kraftübertragung. Läuft eng – eine halbe Nummer grösser wählen. Unisex-Modell.",
+    "geschlecht": [
+      "Männer",
+      "Frauen"
+    ],
+    "alter_min_jahre": 15,
+    "preis_quelle": "Hersteller-Homepage nike.com/ch (Juni 2026)",
+    "neutralschuh": true
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "label": "RAGAS: gpt-4o-mini | RAG: qwen2.5:7b | k=10 | n=10",
+  "rag_llm_model": "qwen2.5:7b",
+  "judge_llm_model": "gpt-4o-mini",
+  "embedding_model": "bge-m3",
+  "top_k": 10,
+  "n_questions": 10,
+  "precision_at_6": 0.75,
+  "recall_at_6": 0.5598,
+  "ndcg_at_6": 0.8623,
+  "ragas_faithfulness": 0.845,
+  "ragas_answer_relevancy": 0.8554,
+  "ragas_ok": true
+}

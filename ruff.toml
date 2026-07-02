@@ -1,0 +1,9 @@
+# Ruff-Konfiguration RunningBot
+# Notebooks sind historische Artefakte (ausgeführte Zellen) — nicht nachträglich linten.
+target-version = "py311"
+exclude = [
+    "Notebooks",
+    "archive",
+    "wandb",
+    "data",
+]

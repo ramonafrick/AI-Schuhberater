@@ -1,0 +1,61 @@
+# === Secrets — niemals committen ===
+.env
+.env.*
+!.env.example
+
+# === Urheberrechtlich geschützte / gescrapte Inhalte (nur lokal) ===
+# Wissensbasis-Cache (Wikipedia- und lauftipps.ch-Volltexte) — wird via
+# Notebooks/01_Data_Loading.ipynb lokal neu erzeugt
+data/docs_cache.pkl
+# Qdrant-Vektordatenbanken (enthalten die embedded Quelltexte)
+data/qdrant_*/
+# Baseline-Ergebnisse mit Quelltext-Chunks
+data/02_baseline.json
+# Testbilder unklarer Herkunft — eigenes Foto einlegen
+data/input/
+
+# === Lokale Artefakte (nicht Teil des öffentlichen Repos) ===
+archive/
+*.pdf
+
+# === Lokale Datenbanken ===
+data/shoe_brands.db
+*.db
+*.sqlite3
+chroma_db/
+
+# === Experiment-Tracking / Tracing ===
+wandb/
+Notebooks/wandb/
+mlruns/
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+
+# === Jupyter ===
+.ipynb_checkpoints/
+
+# === Claude Code — lokale Einstellungen (Skills/Agents/CLAUDE.md sind öffentlich) ===
+.claude/settings.json
+.claude/settings.local.json
+.claude/*.bak.json
+.claude/tests/
+
+# === Chainlit (Alt-Versionen, nur lokal in archive/) ===
+.chainlit/
+chainlit.md
+
+# === IDE / OS ===
+.vscode/
+.idea/
+*Zone.Identifier
+.DS_Store
+
+# === Logs ===
+*.log
+nohup.out
