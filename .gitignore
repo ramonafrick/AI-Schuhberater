@@ -29,6 +29,9 @@ wandb/
 Notebooks/wandb/
 mlruns/
 
+# === graphify (generated knowledge graph, contains local absolute paths) ===
+graphify-out/
+
 # === Python ===
 __pycache__/
 *.py[cod]
